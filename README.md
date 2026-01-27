@@ -1,9 +1,11 @@
 # Stego-Hide 🕵️‍♂️
-A lightweight Java tool that hides secret messages inside image pixels using **Least Significant Bit (LSB) Steganography**.
+An impactful Java tool that demonstrates **Information Hiding** (Steganography). This project hides secret text inside an image's pixels without altering the image's appearance.
 
-### How it works:
-It modifies the last bit of the Red channel in each pixel. The change is invisible to the human eye but readable by the computer.
+## 🚀 How to Run
+1. Open your terminal.
+2. Compile: `javac StegoHide.java`
+3. Hide a message: `java StegoHide encode your_image.png "Your Secret Message"`
+4. Reveal a message: `java StegoHide decode encoded_output.png`
 
-### Usage:
-1. **To Hide:** `java StegoHide encode image.png "Secret Message"`
-2. **To Reveal:** `java StegoHide decode encoded_output.png`
+## 🧠 The Science
+This project uses **Least Significant Bit (LSB)** manipulation. It extracts the Red channel of each pixel and modifies the last bit to store the binary data of your message.
