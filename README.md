@@ -1,3 +1,5 @@
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/24444b47-4782-45fc-8a5b-40fe072ad2a2" />
+
 # Stego-Hide 🕵️‍♂️
 An impactful Java tool that demonstrates **Information Hiding** (Steganography). This project hides secret text inside an image's pixels without altering the image's appearance.
 
